@@ -1,0 +1,36 @@
+<svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg" width="700" height="500">
+  <rect width="100%" height="100%" fill="#FAF7F2"/>
+  <defs>
+    <linearGradient id="gEh" x1="0%" y1="100%" x2="70%" y2="0%">
+      <stop offset="0%" stop-color="#3D2B1A" stop-opacity="1" />
+      <stop offset="30%" stop-color="#B38E5D" stop-opacity="1" />
+      <stop offset="60%" stop-color="#D4C2A1" stop-opacity="1" />
+      <stop offset="100%" stop-color="#EBE3D5" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="g_sep_hero" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B38E5D" stop-opacity="0" />
+      <stop offset="25%" stop-color="#B38E5D" stop-opacity="0.6" />
+      <stop offset="75%" stop-color="#B38E5D" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#B38E5D" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(33, 165)">
+    <g transform="translate(0, 0)">
+      <path
+        d="M 20, 108 C 10, 80, -8, 40, 6, 8 C 18,-18, 48,-28, 68,-16 C 90, -4, 96, 20, 82, 36 C 68, 52, 44, 56, 30, 46 C 16, 36, 18, 16, 32, 6 C 44, -2, 58, 0, 62, 8"
+        fill="none" stroke="url(#gEh)" stroke-width="6.2" stroke-linecap="round" />
+      <path d="M 36, 104 C 28, 78, 14, 44, 24, 16 C 32, -6, 56,-18, 74, -8 C 94, 4, 98, 26, 86, 42" fill="none"
+        stroke="#322C28" stroke-width="1.5" stroke-linecap="round" opacity="0.25" />
+    </g>
+    <g transform="translate(92, -37.5)">
+      <line x1="0" y1="-15" x2="0" y2="180" stroke="url(#g_sep_hero)" stroke-width="0.8" />
+      <text x="25" y="60" font-family="Optima, Candara, sans-serif" font-size="52" letter-spacing="8"
+        fill="#1A1714">Pilar Marulanda</text>
+      <line x1="25" y1="85" x2="550" y2="85" stroke="#B38E5D" stroke-width="0.5" opacity="0.4" />
+      <text x="26" y="115" font-family="Optima, Candara, sans-serif" font-size="30" font-style="italic" letter-spacing="8"
+        fill="#5C544E">joyería artesanal</text>
+      <text x="26" y="150" font-family="Optima, Candara, sans-serif" font-size="20" letter-spacing="12"
+        fill="#B38E5D" font-weight="bold">C O L O M B I A</text>
+    </g>
+  </g>
+</svg>

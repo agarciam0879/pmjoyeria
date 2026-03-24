@@ -1,0 +1,73 @@
+<svg viewBox="0 0 700 500" xmlns="http://www.w3.org/2000/svg" width="700" height="500">
+  <defs>
+    <!-- Gradiente símbolo — mismos valores aprobados -->
+    <linearGradient id="gSimbolo"
+                    x1="-8"  y1="108"
+                    x2="98"  y2="-28"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#A67C45"/>
+      <stop offset="35%"  stop-color="#B38E5D"/>
+      <stop offset="65%"  stop-color="#D4B884"/>
+      <stop offset="85%"  stop-color="#EDD99F"/>
+      <stop offset="100%" stop-color="#FAF0D0" stop-opacity="0.80"/>
+    </linearGradient>
+
+    <!-- Gradiente trazo apoyo -->
+    <linearGradient id="gApoyo"
+                    x1="-8"  y1="108"
+                    x2="98"  y2="-28"
+                    gradientUnits="userSpaceOnUse">
+      <stop offset="0%"   stop-color="#A67C45" stop-opacity="0.8"/>
+      <stop offset="50%"  stop-color="#B38E5D" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#D4B884" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Separador vertical — mismo dorado, aparece y desaparece -->
+    <linearGradient id="gSep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#B38E5D" stop-opacity="0"/>
+      <stop offset="25%"  stop-color="#B38E5D" stop-opacity="0.6"/>
+      <stop offset="75%"  stop-color="#B38E5D" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#B38E5D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(125, 165)">
+
+    <!-- Símbolo espiral -->
+    <g transform="translate(0, 0)">
+      <path d="M 20,108 C 10,80 -8,40 6,8 C 18,-18 48,-28 68,-16 C 90,-4 96,20 82,36 C 68,52 44,56 30,46 C 16,36 18,16 32,6 C 44,-2 58,0 62,8"
+            fill="none" stroke="url(#gSimbolo)" stroke-width="6.2" stroke-linecap="round"/>
+      <path d="M 36,104 C 28,78 14,44 24,16 C 32,-6 56,-18 74,-8 C 94,4 98,26 86,42"
+            fill="none" stroke="url(#gApoyo)" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Tipografía + separador -->
+    <g transform="translate(92, -15)">
+      <!-- Línea separadora vertical -->
+      <line x1="0" y1="-25" x2="0" y2="125" stroke="url(#gSep)" stroke-width="0.8"/>
+
+      <!-- Pilar Marulanda -->
+      <text x="25" y="45"
+            font-family="Optima, Candara, sans-serif"
+            font-size="36" letter-spacing="12"
+            fill="#B38E5D">Pilar Marulanda</text>
+
+      <!-- Línea horizontal bajo el nombre -->
+      <line x1="25" y1="62" x2="490" y2="62"
+            stroke="#B38E5D" stroke-width="0.5" opacity="0.4"/>
+
+      <!-- joyería artesanal -->
+      <text x="26" y="92"
+            font-family="Optima, Candara, sans-serif"
+            font-size="20" font-style="italic" letter-spacing="10"
+            fill="#CBA878">joyería artesanal</text>
+
+      <!-- C O L O M B I A -->
+      <text x="26" y="125"
+            font-family="Optima, Candara, sans-serif"
+            font-size="14" letter-spacing="13"
+            fill="#A67C45" font-weight="bold">C O L O M B I A</text>
+    </g>
+
+  </g>
+</svg>
